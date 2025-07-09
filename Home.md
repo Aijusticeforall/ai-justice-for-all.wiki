@@ -18,6 +18,7 @@ This wiki expands on our mission, the constitution, technical phases, and more.
 - [Case Simulation Example](https://github.com/aijusticeforall/ai-justice-for-all/wiki/Case-Simulation)
 - [Contribute & Join](https://github.com/aijusticeforall/ai-justice-for-all/wiki/Contribute)
 - [Ethics & FAQ](https://github.com/aijusticeforall/ai-justice-for-all/wiki/Ethics-&-FAQ)
+- [Intent & Bias Engine](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Intent-&-Bias-Engine)
 
 ---
 
