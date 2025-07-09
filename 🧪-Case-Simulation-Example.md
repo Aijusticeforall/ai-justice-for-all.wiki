@@ -1,4 +1,3 @@
-# 🧪 Case Simulation Example
 
 _This is a sample use case of the Phase 2 AI Justice Simulator._
 
