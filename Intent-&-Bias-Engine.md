@@ -1,19 +1,52 @@
-# 🔍 Intent & Bias Engine
+# 🧠 Intent & Bias Engine
 
-At the heart of the AI Justice Engine lies a dual-core system:
-
----
-
-## 🔎 Intent Scanner  
-- Trained on trauma psychology, behavior patterns, and linguistic analysis.
-- Detects intent behind actions — malice, mistake, self-defense, etc.
-- Helps distinguish between accident vs crime, fear vs threat.
-
-## 🚫 Bias Filter  
-- Cross-references input against global bias markers (racial, religious, gender, wealth).
-- Removes subconscious judge-like bias from decisions.
-- Protects marginalized groups and ensures neutrality.
+The **Intent & Bias Engine** is a core module of the AI Justice system.  
+Its goal is to go beyond surface-level facts and uncover the *true intent*, *motive*, and *bias* present in human and legal decisions.
 
 ---
 
-This engine allows AI to act not just as a logical processor, but as a **moral interpreter**.
+## 🎯 Why It Matters
+
+Modern justice often misses context — especially:
+
+- Cultural differences
+- Neurodivergent behavior
+- Misinterpreted motives
+- Biased legal language
+
+This engine brings **contextual intelligence** into justice.
+
+---
+
+## 🧩 How It Works
+
+- Uses **natural language understanding** to assess statements, documents, and testimonies
+- Compares detected intent with legal outcome
+- Flags inconsistencies or hidden bias
+- Operates alongside our **Verdict Verifier** system
+
+---
+
+## ⚖️ Use Cases
+
+- 📚 Family court: Recognize manipulative framing in custody battles
+- 🧑‍⚖️ Sentencing: Flag unconscious bias or extreme deviation from norms
+- 🔍 Investigations: Detect intent in incomplete or one-sided accounts
+
+---
+
+## 🛡️ Transparent & Explainable
+
+All conclusions from this engine are:
+
+- **Logged**
+- **Verifiable**
+- **Available for public peer review**
+
+This ensures **trust, accountability, and zero black-box logic**.
+
+---
+
+> “Justice is not only about *what* was done — but *why* it was done.”  
+> – AI Justice Team
+
