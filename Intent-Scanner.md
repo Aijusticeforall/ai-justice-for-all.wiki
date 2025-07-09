@@ -1,28 +1,51 @@
-🧠 Intent & Bias Engine
-The Intent & Bias Engine is a core part of the AI Justice system.
-Its mission is to deeply analyze the intent behind human actions, and identify biases in both human and AI-driven judgments.
+# 🧠 Intent & Bias Engine
 
-🧩 Purpose
-Understand motive and intent beyond surface-level actions
+The **Intent & Bias Engine** is a core module of the AI Justice system.  
+Its goal is to go beyond surface-level facts and uncover the *true intent*, *motive*, and *bias* present in human and legal decisions.
 
-Expose hidden biases in legal language, policies, or judgment
+---
 
-Assist in reconstructing context for fairness and moral alignment
+## 🎯 Why It Matters
 
-🔎 How It Works
-Leverages natural language processing (NLP) to analyze testimony and documentation
+Modern justice often misses context — especially:
 
-Uses trained ethical models to evaluate fairness
+- Cultural differences
+- Neurodivergent behavior
+- Misinterpreted motives
+- Biased legal language
 
-Detects manipulation, framing, or partiality in legal decisions
+This engine brings **contextual intelligence** into justice.
 
-⚖️ Example Use Cases
-Flagging biased rulings in criminal sentencing
+---
 
-Reconstructing full context in family court cases
+## 🧩 How It Works
 
-Clarifying misunderstood actions based on cultural or neurological intent
+- Uses **natural language understanding** to assess statements, documents, and testimonies
+- Compares detected intent with legal outcome
+- Flags inconsistencies or hidden bias
+- Operates alongside our **Verdict Verifier** system
 
-🔐 Transparency
-All findings by the Intent & Bias Engine are logged, explainable, and open for public peer review.
+---
 
+## ⚖️ Use Cases
+
+- 📚 Family court: Recognize manipulative framing in custody battles
+- 🧑‍⚖️ Sentencing: Flag unconscious bias or extreme deviation from norms
+- 🔍 Investigations: Detect intent in incomplete or one-sided accounts
+
+---
+
+## 🛡️ Transparent & Explainable
+
+All conclusions from this engine are:
+
+- **Logged**
+- **Verifiable**
+- **Available for public peer review**
+
+This ensures **trust, accountability, and zero black-box logic**.
+
+---
+
+> “Justice is not only about *what* was done — but *why* it was done.”  
+> – AI Justice Team
