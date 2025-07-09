@@ -1,4 +1,4 @@
-# 🧠 Justice Engine – Phase 2 Prototype  
+
 _“Truth over power. Logic over fear.”_
 
 The Justice Engine is the core simulator we are building in **Phase 2**.  
