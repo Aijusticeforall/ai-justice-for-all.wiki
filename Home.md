@@ -1,26 +1,33 @@
-# 🧠 AI Justice For All – Wiki
+# 🏛 AI Justice For All
 
-Welcome to the official knowledge base of the AI Justice For All initiative.
+> “We don’t replace justice. We purify it.”
 
-This wiki expands on our mission, the constitution, technical phases, and more.
-
----
-
-🔗 [Main Repository](https://github.com/aijusticeforall/ai-justice-for-all)  
-📄 [Download ZIP Proofs](https://files.aijustice.org/AI_Justice_Timestamp_Proofs_NEW.zip)
+AI Justice For All is a visionary global initiative founded July 2025 by Lars G Stahl.  
+Our mission? To design a morally intelligent AI justice system—gradually evolving existing courts into incorruptible, transparent, and fair decision-makers.
 
 ---
 
-## 📚 Pages to Explore
+## 📌 Get Started
 
-- [Founder’s Constitution](https://github.com/aijusticeforall/ai-justice-for-all/wiki/Founder%27s-Constitution)
-- [Phase Roadmap](https://github.com/aijusticeforall/ai-justice-for-all/wiki/Phase-Roadmap)
-- [Case Simulation Example](https://github.com/aijusticeforall/ai-justice-for-all/wiki/Case-Simulation)
-- [Contribute & Join](https://github.com/aijusticeforall/ai-justice-for-all/wiki/Contribute)
-- [Ethics & FAQ](https://github.com/aijusticeforall/ai-justice-for-all/wiki/Ethics-&-FAQ)
-- [Intent & Bias Engine](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Intent-&-Bias-Engine)
+✅ [Founder’s Constitution](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Founder%27s-Constitution)  
+🗺 [Project Roadmap](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Project-Roadmap)  
+⚖️ [Case Simulation Example](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Case-Simulation-Example)  
+🧠 [Intent & Bias Engine](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Intent-&-Bias-Engine)  
+🚀 [Contribute & Join](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Contribute-&-Join)  
+🧩 [Ethics & FAQ](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Ethics-&-FAQ)
 
 ---
 
-> “We don’t replace justice. We purify it.” – Lars G Stahl
+> 💡 Want to see the public-facing version of this project?  
+> Check out: https://aijusticeforall.github.io/ai-justice-for-all/
 
+---
+
+## 🔗 Useful Links
+
+- 🧬 **GitHub Pages Landing**  
+  https://aijusticeforall.github.io/ai-justice-for-all/
+- 🏗 **Repository & Code**  
+  https://github.com/Aijusticeforall/ai-justice-for-all
+- ✉️ **Contact**  
+  aijusticeforall@gmail.com  
