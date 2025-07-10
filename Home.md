@@ -13,8 +13,8 @@ Our mission? To design a morally intelligent AI justice system—gradually evolv
 🗺 [Project Roadmap](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Project-Roadmap)  
 ⚖️ [Case Simulation Example](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Case-Simulation-Example)  
 🧠 [Intent & Bias Engine](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Intent-&-Bias-Engine)  
-🚀 [Contribute & Join](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Contribute-&-Join)  
-🧩 [Ethics & FAQ](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Ethics-&-FAQ)
+🚀 [Contribute & Join](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Contribute-%26-Join)  
+🧩 [Ethics & FAQ](https://github.com/Aijusticeforall/ai-justice-for-all/wiki/Ethics-%26-FAQ)
 
 ---
 
@@ -31,3 +31,4 @@ Our mission? To design a morally intelligent AI justice system—gradually evolv
   https://github.com/Aijusticeforall/ai-justice-for-all
 - ✉️ **Contact**  
   aijusticeforall@gmail.com  
+
